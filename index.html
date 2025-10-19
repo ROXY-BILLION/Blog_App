@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Blog App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a2e0e9a6f6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- 🧭 Navbar -->
+  <header>
+    <h1>📰X-Technologies Blog</h1>
+    <nav id="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="article.html">Articles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="menuToggle">☰</div>
+  </header>
+
+  <!-- 🖼️ Hero Section -->
+  <section class="hero">
+    <img src="X.jpg" alt="Blog Hero">
+    <div class="hero-text">
+      <h2>Welcome to My Tech Blog</h2>
+      <p>Explore the latest insights in Web Development, AI, and MERN Stack Tutorials!</p>
+    </div>
+  </section>
+
+  <!-- 📝 Blog Section -->
+  <main class="blog-container">
+    <article class="blog-post">
+      <img src="frontend.jpeg" alt="Blog 1">
+      <h3>Understanding JavaScript Closures</h3>
+      <p class="blog-text">
+        Closures let functions access variables from an outer scope even after that scope has closed.
+        <span class="more-text">
+          They are used to create private data, handle state in callbacks, and make modular, secure code.
+        </span>
+      </p>
+      <button class="read-more">Read More</button>
+    </article>
+
+    <article class="blog-post">
+      <img src="Game.jpeg" alt="Blog 2">
+      <h3>Building Your Portfolio Website</h3>
+      <p class="blog-text">
+        Every developer should have a personal portfolio that showcases their projects and skills.
+        <span class="more-text">
+          You can start with HTML, CSS, and JavaScript, then expand to React or MERN for dynamic updates.
+        </span>
+      </p>
+      <button class="read-more">Read More</button>
+    </article>
+
+    <article class="blog-post">
+      <img src="web.jpeg" alt="Blog 3">
+      <h3>Mastering Responsive Design</h3>
+      <p class="blog-text">
+        Responsive design ensures your site adapts beautifully across devices.
+        <span class="more-text">
+          Use flexible grids, relative units, and media queries to make layouts mobile-friendly.
+        </span>
+      </p>
+      <button class="read-more">Read More</button>
+    </article>
+  </main>
+
+ <!-- 🌍 Social Footer -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+      <a href="https://tiktok.com"><i class="fab fa-tiktok"></i></a>
+      <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/8107074843"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://linkedin.com"><i class="fab fa-linkedin"></i></a>
+      <a href="https://twitter.com"><i class="fab fa-x-twitter"></i></a>
+    </div>
+    <p>&copy; 2025 X-Technologies | Powered by Divine Gift 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
